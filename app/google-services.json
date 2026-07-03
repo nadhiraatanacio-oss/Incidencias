@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "652548878964",
+    "project_id": "sistema-incidencia-af21e",
+    "storage_bucket": "sistema-incidencia-af21e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652548878964:android:a589815f17c9829bbad721",
+        "android_client_info": {
+          "package_name": "com.example.incidencias"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCyLo5DH0-jeooWuOzQlDwuSNRx4V-TWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
